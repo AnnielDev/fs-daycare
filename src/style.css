@@ -1,1 +1,154 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap");
 @import "tailwindcss";
+
+@theme {
+  --color-primary-fixed-dim: #8cd88b;
+  --color-surface-dim: #dbdad6;
+  --color-secondary-fixed: #ffddb6;
+  --color-on-background: #1b1c1a;
+  --color-inverse-on-surface: #f2f1ed;
+  --color-tertiary-fixed-dim: #89d0ed;
+  --color-tertiary: #0c6780;
+  --color-on-surface-variant: #40493e;
+  --color-on-secondary-fixed: #2a1800;
+  --color-outline-variant: #c0c9bb;
+  --color-tertiary-fixed: #baeaff;
+  --color-surface-container-high: #e9e8e4;
+  --color-secondary-container: #feb246;
+  --color-inverse-surface: #2f312e;
+  --color-surface-tint: #226c2c;
+  --color-inverse-primary: #8cd88b;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-highest: #e3e2df;
+  --color-on-primary-container: #005317;
+  --color-on-error: #ffffff;
+  --color-on-primary-fixed-variant: #005317;
+  --color-surface-container: #efeeea;
+  --color-on-error-container: #93000a;
+  --color-secondary: #845400;
+  --color-on-tertiary-container: #004d61;
+  --color-background: #faf9f5;
+  --color-on-primary: #ffffff;
+  --color-on-secondary-container: #6f4600;
+  --color-surface: #faf9f5;
+  --color-primary: #226c2c;
+  --color-outline: #707a6d;
+  --color-primary-container: #7bc67b;
+  --color-surface-variant: #e3e2df;
+  --color-on-surface: #1b1c1a;
+  --color-on-secondary: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-error: #ba1a1a;
+  --color-primary-fixed: #a7f5a5;
+  --color-surface-bright: #faf9f5;
+  --color-on-secondary-fixed-variant: #643f00;
+  --color-on-tertiary-fixed-variant: #004d62;
+  --color-surface-container-low: #f4f4f0;
+  --color-on-tertiary: #ffffff;
+  --color-on-primary-fixed: #002105;
+  --color-on-tertiary-fixed: #001f29;
+  --color-secondary-fixed-dim: #ffb95a;
+  --color-tertiary-container: #77bedb;
+
+  --spacing-xs: 4px;
+  --spacing-base: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 24px;
+  --spacing-lg: 48px;
+  --spacing-xl: 80px;
+  --spacing-margin-mobile: 16px;
+  --spacing-margin-desktop: 40px;
+  --spacing-gutter: 24px;
+  --spacing-container-max: 1200px;
+
+  --radius: 1rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Be Vietnam Pro", sans-serif;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-headline-sm: 22px;
+  --text-headline-sm--line-height: 30px;
+  --text-headline-sm--font-weight: 600;
+  --text-headline-xl-mobile: 32px;
+  --text-headline-xl-mobile--line-height: 40px;
+  --text-headline-xl-mobile--font-weight: 800;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--font-weight: 600;
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+  --text-body-sm: 14px;
+  --text-body-sm--line-height: 20px;
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 44px;
+  --text-headline-lg--letter-spacing: -0.01em;
+  --text-headline-lg--font-weight: 700;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.05em;
+  --text-label-lg--font-weight: 600;
+  --text-headline-md: 28px;
+  --text-headline-md--line-height: 36px;
+  --text-headline-md--font-weight: 700;
+  --text-headline-xl: 48px;
+  --text-headline-xl--line-height: 56px;
+  --text-headline-xl--letter-spacing: -0.02em;
+  --text-headline-xl--font-weight: 800;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+  }
+}
+
+@layer components {
+  .font-headline-xl,
+  .font-headline-xl-mobile,
+  .font-headline-lg,
+  .font-headline-md,
+  .font-headline-sm {
+    font-family: var(--font-headline);
+  }
+
+  .font-body-lg,
+  .font-body-md,
+  .font-body-sm,
+  .font-label-lg,
+  .font-label-md {
+    font-family: var(--font-body);
+  }
+
+  .material-symbols-outlined {
+    font-family: "Material Symbols Outlined";
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  }
+
+  .tinted-shadow-primary {
+    box-shadow: 0 10px 25px -5px rgba(34, 108, 44, 0.15);
+  }
+
+  .tinted-shadow-secondary {
+    box-shadow: 0 10px 25px -5px rgba(132, 84, 0, 0.15);
+  }
+
+  .tinted-shadow-tertiary {
+    box-shadow: 0 10px 25px -5px rgba(12, 103, 128, 0.15);
+  }
+
+  .page-enter-active,
+  .page-leave-active {
+    transition: opacity 220ms ease, transform 220ms ease;
+  }
+
+  .page-enter-from,
+  .page-leave-to {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
