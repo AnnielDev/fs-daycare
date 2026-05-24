@@ -1,6 +1,6 @@
 import { createRouter, createWebHistory } from "vue-router";
-import HomeView from "../views/HomeView.vue";
-import ActivitiesView from "../views/ActivitiesView.vue";
+import HomeView from "@/views/HomeView.vue";
+import ActivitiesView from "@/views/ActivitiesView.vue";
 
 const router = createRouter({
   history: createWebHistory(),

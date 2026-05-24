@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import ActivitiesCta from "../components/activities/ActivitiesCta.vue";
-import ActivitiesFeaturedGrid from "../components/activities/ActivitiesFeaturedGrid.vue";
-import ActivitiesHero from "../components/activities/ActivitiesHero.vue";
-import ActivitiesSchedule from "../components/activities/ActivitiesSchedule.vue";
-import DefaultLayout from "../layouts/DefaultLayout.vue";
+import ActivitiesCta from "@/components/activities/ActivitiesCta.vue";
+import ActivitiesFeaturedGrid from "@/components/activities/ActivitiesFeaturedGrid.vue";
+import ActivitiesHero from "@/components/activities/ActivitiesHero.vue";
+import ActivitiesSchedule from "@/components/activities/ActivitiesSchedule.vue";
+import DefaultLayout from "@/layouts/DefaultLayout.vue";
 </script>
 
 <template>

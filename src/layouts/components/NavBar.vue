@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from "vue";
-import { useI18n } from "../../i18n";
+import { useI18n } from "@/i18n";
 
 const { locale, setLocale, t } = useI18n();
 

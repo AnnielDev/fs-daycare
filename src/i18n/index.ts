@@ -1,6 +1,6 @@
 import { ref } from "vue";
-import en from "../locales/en.json";
-import es from "../locales/es.json";
+import en from "@/locales/en.json";
+import es from "@/locales/es.json";
 
 export type Locale = "en" | "es";
 
