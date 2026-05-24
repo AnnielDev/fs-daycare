@@ -27,7 +27,7 @@ const { t } = useI18n();
             <span class="material-symbols-outlined text-[18px]">wb_sunny</span
             >09:30 AM
           </div>
-          <div class="flex-grow">
+          <div class="grow">
             <h4 class="mb-xs font-headline-sm text-[18px]">
               {{ t("activities.s1Title") }}
             </h4>
@@ -51,7 +51,7 @@ const { t } = useI18n();
             <span class="material-symbols-outlined text-[18px]">texture</span
             >11:30 AM
           </div>
-          <div class="flex-grow">
+          <div class="grow">
             <h4 class="mb-xs font-headline-sm text-[18px]">
               {{ t("activities.s2Title") }}
             </h4>
@@ -75,7 +75,7 @@ const { t } = useI18n();
             <span class="material-symbols-outlined text-[18px]">star</span>02:30
             PM
           </div>
-          <div class="flex-grow">
+          <div class="grow">
             <h4 class="mb-xs font-headline-sm text-[18px]">
               {{ t("activities.s3Title") }}
             </h4>
@@ -100,7 +100,7 @@ const { t } = useI18n();
               >gallery_thumbnail</span
             >04:30 PM
           </div>
-          <div class="flex-grow">
+          <div class="grow">
             <h4 class="mb-xs font-headline-sm text-[18px]">
               {{ t("activities.s4Title") }}
             </h4>

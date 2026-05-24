@@ -32,7 +32,7 @@ const { t } = useI18n();
         ></div>
         <img
           alt="Happy children playing"
-          class="tinted-shadow-primary relative aspect-[4/3] w-full rounded-xl object-cover"
+          class="tinted-shadow-primary relative aspect-4/3 w-full rounded-xl object-cover"
           src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvWHzAJ2MYtXk6PM26AjGR8bbMruV1wgwrT0kUgYVzWbXa_APbeKODyHnVyj6sywwaGnIXbx-xAu9_RExZr7lic2OUrlJQDFGbk_PxNA7dcGRpc9mS-JqsjXCCr_f583cDBcX_GRm2HctLKD22czSVy1cEcL-qkxE_nNKJ04MFx7tks_g6-b4tDVlEaEie7TMozVMswIjGFtDXNTyus_xgF7Ko27DoUmygrcGAu1VKvRjnkBJAGzkWdeSDGeVEPFLBBUSFE3E5ETE"
         />
         <div
