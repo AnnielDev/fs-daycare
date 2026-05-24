@@ -3,11 +3,11 @@ import ActivitiesCta from "@/components/activities/ActivitiesCta.vue";
 import ActivitiesFeaturedGrid from "@/components/activities/ActivitiesFeaturedGrid.vue";
 import ActivitiesHero from "@/components/activities/ActivitiesHero.vue";
 import ActivitiesSchedule from "@/components/activities/ActivitiesSchedule.vue";
-import DefaultLayout from "@/layouts/DefaultLayout.vue";
+import MainLayout from "@/layouts/MainLayout.vue";
 </script>
 
 <template>
-  <DefaultLayout>
+  <MainLayout>
     <main
       class="mx-auto max-w-container-max px-margin-mobile py-xl md:px-margin-desktop"
     >
@@ -16,5 +16,5 @@ import DefaultLayout from "@/layouts/DefaultLayout.vue";
       <ActivitiesSchedule />
       <ActivitiesCta />
     </main>
-  </DefaultLayout>
+  </MainLayout>
 </template>
