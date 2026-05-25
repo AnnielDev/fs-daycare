@@ -10,7 +10,7 @@ const isMenuOpen = ref(false);
 const navLinks = [
   { to: "/", labelKey: "nav.home" },
   { to: "/activities", labelKey: "nav.activities" },
-  { href: "#", labelKey: "nav.pictures" },
+  // { href: "#", labelKey: "nav.pictures" },
 ];
 
 const closeMenu = () => {
