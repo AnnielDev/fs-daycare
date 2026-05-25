@@ -1,7 +1,32 @@
 <script setup lang="ts">
+import { ref, onMounted, onUnmounted } from "vue";
 import { useI18n } from "@/i18n";
 
 const { t } = useI18n();
+
+const isImageOpen = ref(false);
+
+const openImage = () => {
+  isImageOpen.value = true;
+};
+
+const closeImage = () => {
+  isImageOpen.value = false;
+};
+
+const handleKeyDown = (e: KeyboardEvent) => {
+  if (e.key === "Escape") {
+    closeImage();
+  }
+};
+
+onMounted(() => {
+  window.addEventListener("keydown", handleKeyDown);
+});
+
+onUnmounted(() => {
+  window.removeEventListener("keydown", handleKeyDown);
+});
 </script>
 
 <template>
@@ -130,7 +155,8 @@ const { t } = useI18n();
 
       <div class="flex flex-col items-center text-center">
         <div
-          class="tinted-shadow-primary mb-md h-48 w-48 overflow-hidden rounded-full border-4 border-primary-container/20"
+          class="tinted-shadow-primary mb-md h-48 w-48 cursor-pointer overflow-hidden rounded-full border-4 border-primary-container/20 transition-transform duration-300 hover:scale-105"
+          @click="openImage"
         >
           <img
             alt="Owners"
@@ -154,4 +180,31 @@ const { t } = useI18n();
       </div>
     </div>
   </section>
+
+  <!-- Image Preview Modal -->
+  <Transition
+    enter-active-class="transition duration-300 ease-out"
+    enter-from-class="opacity-0"
+    enter-to-class="opacity-100"
+    leave-active-class="transition duration-200 ease-in"
+    leave-from-class="opacity-100"
+    leave-to-class="opacity-0"
+  >
+    <div
+      v-if="isImageOpen"
+      class="fixed inset-0 z-100 flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
+      @click="closeImage"
+    >
+      <div
+        class="relative max-h-[85vh] max-w-[90vw] transform overflow-hidden rounded-2xl bg-white shadow-2xl transition-transform duration-300"
+        @click.stop
+      >
+        <img
+          alt="Owners Preview"
+          class="h-auto max-h-[80vh] w-auto max-w-full object-contain"
+          src="/owners.png"
+        />
+      </div>
+    </div>
+  </Transition>
 </template>
