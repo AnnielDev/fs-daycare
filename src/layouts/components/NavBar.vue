@@ -7,6 +7,12 @@ const { locale, setLocale, t } = useI18n();
 const locales = ["en", "es"] as const;
 const isMenuOpen = ref(false);
 
+const navLinks = [
+  { to: "/", labelKey: "nav.home" },
+  { to: "/activities", labelKey: "nav.activities" },
+  { href: "#", labelKey: "nav.pictures" },
+];
+
 const closeMenu = () => {
   isMenuOpen.value = false;
 };
@@ -25,33 +31,27 @@ const closeMenu = () => {
         >FS Daycare</RouterLink
       >
       <div class="hidden items-center gap-lg md:flex">
-        <RouterLink
-          class="font-body-md text-body-md transition-colors duration-200"
-          :class="
-            $route.path === '/'
-              ? 'border-b-2 border-primary pb-1 font-bold text-primary'
-              : 'text-on-surface-variant hover:text-primary'
-          "
-          to="/"
-        >
-          {{ t("nav.home") }}
-        </RouterLink>
-        <RouterLink
-          class="font-body-md text-body-md transition-colors duration-200"
-          :class="
-            $route.path === '/activities'
-              ? 'border-b-2 border-primary pb-1 font-bold text-primary'
-              : 'text-on-surface-variant hover:text-primary'
-          "
-          to="/activities"
-        >
-          {{ t("nav.activities") }}
-        </RouterLink>
-        <a
-          class="font-body-md text-body-md text-on-surface-variant transition-colors duration-200 hover:text-primary"
-          href="#"
-          >{{ t("nav.pictures") }}</a
-        >
+        <template v-for="link in navLinks" :key="link.labelKey">
+          <RouterLink
+            v-if="link.to"
+            class="font-body-md text-body-md transition-colors duration-200"
+            :class="
+              $route.path === link.to
+                ? 'border-b-2 border-primary pb-1 font-bold text-primary'
+                : 'text-on-surface-variant hover:text-primary'
+            "
+            :to="link.to"
+          >
+            {{ t(link.labelKey) }}
+          </RouterLink>
+          <a
+            v-else
+            class="font-body-md text-body-md text-on-surface-variant transition-colors duration-200 hover:text-primary"
+            :href="link.href"
+          >
+            {{ t(link.labelKey) }}
+          </a>
+        </template>
         <div
           class="flex items-center rounded-lg border border-outline-variant/50 bg-surface-container-low p-1"
         >
@@ -105,35 +105,29 @@ const closeMenu = () => {
       class="border-t border-outline-variant/40 bg-surface-container-low px-margin-mobile pb-4 pt-3 md:hidden"
     >
       <div class="flex flex-col gap-2">
-        <RouterLink
-          class="rounded-md px-3 py-2 font-body-md text-body-md"
-          :class="
-            $route.path === '/'
-              ? 'bg-primary/15 font-semibold text-primary'
-              : 'text-on-surface-variant'
-          "
-          to="/"
-          @click="closeMenu"
-        >
-          {{ t("nav.home") }}
-        </RouterLink>
-        <RouterLink
-          class="rounded-md px-3 py-2 font-body-md text-body-md"
-          :class="
-            $route.path === '/activities'
-              ? 'bg-primary/15 font-semibold text-primary'
-              : 'text-on-surface-variant'
-          "
-          to="/activities"
-          @click="closeMenu"
-        >
-          {{ t("nav.activities") }}
-        </RouterLink>
-        <a
-          class="rounded-md px-3 py-2 font-body-md text-body-md text-on-surface-variant"
-          href="#"
-          >{{ t("nav.pictures") }}</a
-        >
+        <template v-for="link in navLinks" :key="`mobile-${link.labelKey}`">
+          <RouterLink
+            v-if="link.to"
+            class="rounded-md px-3 py-2 font-body-md text-body-md"
+            :class="
+              $route.path === link.to
+                ? 'bg-primary/15 font-semibold text-primary'
+                : 'text-on-surface-variant'
+            "
+            :to="link.to"
+            @click="closeMenu"
+          >
+            {{ t(link.labelKey) }}
+          </RouterLink>
+          <a
+            v-else
+            class="rounded-md px-3 py-2 font-body-md text-body-md text-on-surface-variant"
+            :href="link.href"
+            @click="closeMenu"
+          >
+            {{ t(link.labelKey) }}
+          </a>
+        </template>
       </div>
     </div>
   </nav>

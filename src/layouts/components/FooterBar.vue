@@ -35,10 +35,10 @@ const { t } = useI18n();
                 />
               </svg>
             </a>
-            <span
+            <!-- <span
               class="material-symbols-outlined cursor-pointer text-primary transition-transform hover:scale-110"
               >camera_alt</span
-            >
+            > -->
           </div>
         </div>
 

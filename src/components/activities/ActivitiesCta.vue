@@ -5,7 +5,7 @@ const { t } = useI18n();
 </script>
 
 <template>
-  <section
+  <!-- <section
     class="relative overflow-hidden rounded-xl bg-primary p-lg text-center text-on-primary md:p-xl"
   >
     <div class="relative z-10">
@@ -34,5 +34,5 @@ const { t } = useI18n();
     <div
       class="absolute -bottom-10 -left-10 h-60 w-60 rounded-full bg-primary-container/20 blur-3xl"
     ></div>
-  </section>
+  </section> -->
 </template>
