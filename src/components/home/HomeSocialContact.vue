@@ -5,7 +5,7 @@ const { t } = useI18n();
 </script>
 
 <template>
-  <section class="overflow-hidden bg-surface-container py-xl">
+  <!-- <section class="overflow-hidden bg-surface-container py-xl">
     <div
       class="mx-auto max-w-container-max px-margin-mobile md:px-margin-desktop"
     >
@@ -19,21 +19,11 @@ const { t } = useI18n();
           class="tinted-shadow-primary w-[88%] min-w-70 snap-center rounded-xl bg-white p-md sm:w-[78%] sm:p-lg md:min-w-100"
         >
           <div class="mb-md flex gap-xs text-primary">
-            <span class="material-symbols-outlined icon-filled"
-              >star</span
-            ><span
-              class="material-symbols-outlined icon-filled"
-              >star</span
-            ><span
-              class="material-symbols-outlined icon-filled"
-              >star</span
-            ><span
-              class="material-symbols-outlined icon-filled"
-              >star</span
-            ><span
-              class="material-symbols-outlined icon-filled"
-              >star</span
-            >
+            <span class="material-symbols-outlined icon-filled">star</span
+            ><span class="material-symbols-outlined icon-filled">star</span
+            ><span class="material-symbols-outlined icon-filled">star</span
+            ><span class="material-symbols-outlined icon-filled">star</span
+            ><span class="material-symbols-outlined icon-filled">star</span>
           </div>
           <p
             class="mb-lg font-body-sm text-body-sm italic text-on-surface sm:font-body-md sm:text-body-md"
@@ -56,21 +46,11 @@ const { t } = useI18n();
           class="tinted-shadow-secondary w-[88%] min-w-70 snap-center rounded-xl bg-white p-md sm:w-[78%] sm:p-lg md:min-w-100"
         >
           <div class="mb-md flex gap-xs text-secondary">
-            <span class="material-symbols-outlined icon-filled"
-              >star</span
-            ><span
-              class="material-symbols-outlined icon-filled"
-              >star</span
-            ><span
-              class="material-symbols-outlined icon-filled"
-              >star</span
-            ><span
-              class="material-symbols-outlined icon-filled"
-              >star</span
-            ><span
-              class="material-symbols-outlined icon-filled"
-              >star</span
-            >
+            <span class="material-symbols-outlined icon-filled">star</span
+            ><span class="material-symbols-outlined icon-filled">star</span
+            ><span class="material-symbols-outlined icon-filled">star</span
+            ><span class="material-symbols-outlined icon-filled">star</span
+            ><span class="material-symbols-outlined icon-filled">star</span>
           </div>
           <p
             class="mb-lg font-body-sm text-body-sm italic text-on-surface sm:font-body-md sm:text-body-md"
@@ -93,21 +73,11 @@ const { t } = useI18n();
           class="tinted-shadow-tertiary w-[88%] min-w-70 snap-center rounded-xl bg-white p-md sm:w-[78%] sm:p-lg md:min-w-100"
         >
           <div class="mb-md flex gap-xs text-tertiary">
-            <span class="material-symbols-outlined icon-filled"
-              >star</span
-            ><span
-              class="material-symbols-outlined icon-filled"
-              >star</span
-            ><span
-              class="material-symbols-outlined icon-filled"
-              >star</span
-            ><span
-              class="material-symbols-outlined icon-filled"
-              >star</span
-            ><span
-              class="material-symbols-outlined icon-filled"
-              >star</span
-            >
+            <span class="material-symbols-outlined icon-filled">star</span
+            ><span class="material-symbols-outlined icon-filled">star</span
+            ><span class="material-symbols-outlined icon-filled">star</span
+            ><span class="material-symbols-outlined icon-filled">star</span
+            ><span class="material-symbols-outlined icon-filled">star</span>
           </div>
           <p
             class="mb-lg font-body-sm text-body-sm italic text-on-surface sm:font-body-md sm:text-body-md"
@@ -128,7 +98,7 @@ const { t } = useI18n();
         </div>
       </div>
     </div>
-  </section>
+  </section> -->
 
   <section class="py-xl">
     <div

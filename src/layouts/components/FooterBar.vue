@@ -18,9 +18,23 @@ const { t } = useI18n();
             {{ t("footer.copy") }}
           </p>
           <div class="mt-sm flex gap-md">
-            <span
-              class="material-symbols-outlined cursor-pointer text-primary transition-transform hover:scale-110"
-              >menu_book</span
+            <a
+              aria-label="Facebook"
+              class="cursor-pointer text-primary transition-transform hover:scale-110"
+              href="https://www.facebook.com/frank.berroa1/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <svg
+                aria-hidden="true"
+                class="h-6 w-6 fill-current"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.02 4.388 11.01 10.125 11.927v-8.437H7.078v-3.49h3.047V9.41c0-3.017 1.792-4.686 4.533-4.686 1.313 0 2.686.236 2.686.236v2.963h-1.514c-1.491 0-1.956.93-1.956 1.885v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.083 24 18.093 24 12.073z"
+                />
+              </svg>
+            </a
             >
             <span
               class="material-symbols-outlined cursor-pointer text-primary transition-transform hover:scale-110"

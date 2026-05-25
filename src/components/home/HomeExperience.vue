@@ -5,7 +5,7 @@ const { t } = useI18n();
 </script>
 
 <template>
-  <section class="py-xl">
+  <!-- <section class="py-xl">
     <div
       class="mx-auto max-w-container-max px-margin-mobile md:px-margin-desktop"
     >
@@ -116,7 +116,7 @@ const { t } = useI18n();
         </div>
       </div>
     </div>
-  </section>
+  </section> -->
 
   <section class="bg-white py-xl">
     <div
@@ -127,51 +127,30 @@ const { t } = useI18n();
           {{ t("home.ownersTitle") }}
         </h2>
       </div>
-      <div class="mx-auto grid max-w-4xl grid-cols-1 gap-xl md:grid-cols-2">
-        <div class="flex flex-col items-center text-center">
-          <div
-            class="tinted-shadow-primary mb-md h-48 w-48 overflow-hidden rounded-full border-4 border-primary-container/20"
-          >
-            <img
-              alt="Sarah - Co-owner"
-              class="h-full w-full object-cover"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCESnVeGFFDzGvxZ12XbPH1JDZJY2MnKXxtjqR_DsM5Coryg1ZoiXSkLFWV7K87U1PHhT7WCiR2XaGeoBPBdGEOJAddG50ZY-Jf3bgztFkdq1LTh27QY1xoloTgl-AQk7QSFNFcz3jUt7tQHr7VA1ZPo8ox4tFUhL-stQMcqnocaF87t-VAHslhIKIJL06ryVcROTJT3c8EKhbwqqM3CtBE0eAj1fvF35bs6mEbbbakqbiT_5VbyVe4qop82ZCCOiPpaZ5EWwdLv94"
-            />
-          </div>
-          <h3 class="font-headline-sm text-headline-sm text-on-surface">
-            Sarah Mitchell
-          </h3>
-          <p
-            class="mb-sm font-label-md text-label-md uppercase tracking-wider text-primary"
-          >
-            {{ t("home.sarahRole") }}
-          </p>
-          <p class="px-md font-body-sm text-body-sm text-on-surface-variant">
-            {{ t("home.sarahText") }}
-          </p>
+
+      <div class="flex flex-col items-center text-center">
+        <div
+          class="tinted-shadow-primary mb-md h-48 w-48 overflow-hidden rounded-full border-4 border-primary-container/20"
+        >
+          <img
+            alt="Owners"
+            class="h-full w-full object-cover"
+            src="/owners.png"
+          />
         </div>
-        <div class="flex flex-col items-center text-center">
-          <div
-            class="tinted-shadow-tertiary mb-md h-48 w-48 overflow-hidden rounded-full border-4 border-tertiary-container/20"
-          >
-            <img
-              alt="David - Co-owner"
-              class="h-full w-full object-cover"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfPbd0fONT0Vi42Gvi1IcY4P2HrKhm1SdepWMcnQJLsFM1ldrVPvVdMucQcC4x4dWKxw-AExz0lAPOEW0a25yzMjwTcqS5NG6OIGHVQ4HZ1XJDblBvHveyecSlZRgDQpAT4KLplUy2oym17ye9NePs6SIffpbwTSbniYNmJi5NDcE3FUA0u8SgsTn6SQuCPHWRUITQANlpw1QuZFb7oq8eHA6Bf70TSOitijf3YrQTDV80tCQ9r1XRk3KtBZbRymQVfEzSfXX5J1o"
-            />
-          </div>
-          <h3 class="font-headline-sm text-headline-sm text-on-surface">
-            David Mitchell
-          </h3>
-          <p
-            class="mb-sm font-label-md text-label-md uppercase tracking-wider text-tertiary"
-          >
-            {{ t("home.davidRole") }}
-          </p>
-          <p class="px-md font-body-sm text-body-sm text-on-surface-variant">
-            {{ t("home.davidText") }}
-          </p>
-        </div>
+        <h3 class="font-headline-sm text-headline-sm text-on-surface">
+          Frank Berroa
+        </h3>
+        <p
+          class="mb-sm font-label-md text-label-md uppercase tracking-wider text-primary"
+        >
+          {{ t("home.role") }}
+        </p>
+        <!-- <p
+          class="px-md max-w-96 font-body-sm text-body-sm text-on-surface-variant"
+        >
+          {{ t("home.sarahText") }}
+        </p> -->
       </div>
     </div>
   </section>

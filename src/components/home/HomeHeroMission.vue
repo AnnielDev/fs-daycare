@@ -35,26 +35,6 @@ const { t } = useI18n();
           class="tinted-shadow-primary relative aspect-4/3 w-full rounded-xl object-cover"
           src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvWHzAJ2MYtXk6PM26AjGR8bbMruV1wgwrT0kUgYVzWbXa_APbeKODyHnVyj6sywwaGnIXbx-xAu9_RExZr7lic2OUrlJQDFGbk_PxNA7dcGRpc9mS-JqsjXCCr_f583cDBcX_GRm2HctLKD22czSVy1cEcL-qkxE_nNKJ04MFx7tks_g6-b4tDVlEaEie7TMozVMswIjGFtDXNTyus_xgF7Ko27DoUmygrcGAu1VKvRjnkBJAGzkWdeSDGeVEPFLBBUSFE3E5ETE"
         />
-        <div
-          class="tinted-shadow-secondary absolute -bottom-6 -left-6 hidden rounded-lg bg-white p-4 md:block"
-        >
-          <div class="flex items-center gap-sm">
-            <div class="rounded-full bg-secondary-container p-2">
-              <span
-                class="material-symbols-outlined text-on-secondary-container"
-                >child_care</span
-              >
-            </div>
-            <div>
-              <div class="font-label-lg text-label-lg text-on-surface">
-                {{ t("home.happyKids") }}
-              </div>
-              <div class="font-body-sm text-body-sm text-on-surface-variant">
-                {{ t("home.happyKidsSub") }}
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </div>
   </section>
