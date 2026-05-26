@@ -7,7 +7,13 @@ const { locale, setLocale, t } = useI18n();
 const locales = ["en", "es"] as const;
 const isMenuOpen = ref(false);
 
-const navLinks = [
+type NavLink = {
+  labelKey: string;
+  to?: string;
+  href?: string;
+};
+
+const navLinks: NavLink[] = [
   { to: "/", labelKey: "nav.home" },
   { to: "/activities", labelKey: "nav.activities" },
   // { href: "#", labelKey: "nav.pictures" },

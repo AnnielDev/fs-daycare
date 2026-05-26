@@ -1,9 +1,3 @@
-<script setup lang="ts">
-import { useI18n } from "@/i18n";
-
-const { t } = useI18n();
-</script>
-
 <template>
   <!-- <section
     class="relative overflow-hidden rounded-xl bg-primary p-lg text-center text-on-primary md:p-xl"

@@ -1,4 +1,4 @@
-import { ref } from "vue";
+import { createI18n, useI18n as useVueI18n } from "vue-i18n";
 import en from "@/locales/en.json";
 import es from "@/locales/es.json";
 
@@ -12,30 +12,32 @@ const getInitialLocale = (): Locale => {
   return saved === "es" || saved === "en" ? saved : "en";
 };
 
-const locale = ref<Locale>(getInitialLocale());
-
-const messages: Record<Locale, Record<string, unknown>> = { en, es };
-
-const getByPath = (obj: Record<string, unknown>, path: string): string => {
-  const value = path
-    .split(".")
-    .reduce<unknown>((acc, key) =>
-      typeof acc === "object" && acc !== null
-        ? (acc as Record<string, unknown>)[key]
-        : undefined,
-    obj);
-
-  return typeof value === "string" ? value : path;
-};
-
-const setLocale = (value: Locale): void => {
-  locale.value = value;
-  if (typeof window !== "undefined") {
-    window.localStorage.setItem(STORAGE_KEY, value);
-  }
-};
+export const i18n = createI18n({
+  legacy: false,
+  locale: getInitialLocale(),
+  fallbackLocale: "en",
+  messages: {
+    en,
+    es,
+  },
+});
 
 export const useI18n = () => {
-  const t = (path: string): string => getByPath(messages[locale.value], path);
-  return { locale, setLocale, t };
+  const { locale, t, ...rest } = useVueI18n();
+
+  const setLocale = (value: Locale): void => {
+    locale.value = value;
+    if (typeof window !== "undefined") {
+      window.localStorage.setItem(STORAGE_KEY, value);
+    }
+  };
+
+  return {
+    locale,
+    setLocale,
+    t,
+    ...rest,
+  };
 };
+
+export default i18n;
