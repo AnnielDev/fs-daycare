@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { ref } from "vue";
+import { useRoute } from "vue-router";
 import { useI18n } from "@/i18n";
 
+const route = useRoute();
 const { locale, setLocale, t } = useI18n();
 
 const locales = ["en", "es"] as const;
@@ -42,7 +44,7 @@ const closeMenu = () => {
             v-if="link.to"
             class="font-body-md text-body-md transition-colors duration-200"
             :class="
-              $route.path === link.to
+              route.path === link.to
                 ? 'border-b-2 border-primary pb-1 font-bold text-primary'
                 : 'text-on-surface-variant hover:text-primary'
             "
@@ -116,7 +118,7 @@ const closeMenu = () => {
             v-if="link.to"
             class="rounded-md px-3 py-2 font-body-md text-body-md"
             :class="
-              $route.path === link.to
+              route.path === link.to
                 ? 'bg-primary/15 font-semibold text-primary'
                 : 'text-on-surface-variant'
             "
