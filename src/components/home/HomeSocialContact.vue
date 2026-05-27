@@ -140,7 +140,30 @@ const { t } = useI18n();
                 <div class="font-label-lg text-label-lg">
                   {{ t("home.phoneTitle") }}
                 </div>
-                <div class="font-body-sm text-body-sm">(555) 123-4567</div>
+                <div class="font-body-sm text-body-sm">+1 484-506-3720</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-md">
+              <div
+                class="flex h-10 w-10 items-center justify-center rounded-full bg-primary-container/20 text-primary"
+              >
+                <span class="material-symbols-outlined">email</span>
+              </div>
+              <div>
+                <div class="font-label-lg text-label-lg">Email</div>
+                <div class="font-body-sm text-body-sm">
+                  <a
+                    class="text-primary hover:underline"
+                    href="mailto:FSDAYCARE1114@GMAIL.COM"
+                    >FSDAYCARE1114@GMAIL.COM</a
+                  >
+                  <br />
+                  <a
+                    class="text-primary hover:underline"
+                    href="mailto:frankberroa5@gmail.com"
+                    >frankberroa5@gmail.com</a
+                  >
+                </div>
               </div>
             </div>
             <div class="flex items-center gap-md">
@@ -154,7 +177,7 @@ const { t } = useI18n();
                   {{ t("home.locationTitle") }}
                 </div>
                 <div class="font-body-sm text-body-sm">
-                  123 Joyful Lane, Sunnyvale, CA 94087
+                  1114 W Liberty st allentown P.A 18102
                 </div>
               </div>
             </div>

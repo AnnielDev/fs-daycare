@@ -14,8 +14,8 @@
     "contact": "Contactanos",
     "faqs": "Preguntas Frecuentes",
     "visit": "Visitanos",
-    "hours": "Horario: 7AM - 6PM",
-    "weekdays": "Lunes a Viernes"
+    "hours": "Horario: 24/7",
+    "weekdays": "Todos los dias"
   },
   "home": {
     "tag": "Cultivando alegria cada dia",
@@ -56,7 +56,7 @@
     "contactTitle": "Ponte en Contacto",
     "contactText": "Tienes dudas sobre inscripcion o quieres agendar un tour? Nos encantara ayudarte.",
     "hoursTitle": "Horario",
-    "hoursText": "Lun - Vie: 7AM - 6PM",
+    "hoursText": "Todos los dias 24/7",
     "phoneTitle": "Telefono",
     "locationTitle": "Ubicacion"
   },

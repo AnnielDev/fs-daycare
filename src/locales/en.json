@@ -14,8 +14,8 @@
     "contact": "Contact Us",
     "faqs": "FAQs",
     "visit": "Visit Us",
-    "hours": "Operating Hours: 7AM - 6PM",
-    "weekdays": "Monday through Friday"
+    "hours": "Operating Hours: 24/7",
+    "weekdays": "Every Day"
   },
   "home": {
     "tag": "Nurturing Joy Every Day",
@@ -56,7 +56,7 @@
     "contactTitle": "Get in Touch",
     "contactText": "Have questions about enrollment or want to schedule a tour? We'd love to hear from you.",
     "hoursTitle": "Operating Hours",
-    "hoursText": "Mon - Fri: 7AM - 6PM",
+    "hoursText": "Every day 24/7",
     "phoneTitle": "Phone Number",
     "locationTitle": "Our Location"
   },
